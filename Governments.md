@@ -6,6 +6,7 @@
 
 ## Military dictatorship
 - Militarist
+- Authoritarian
 
 ## Feudal kingdom
 - Generic dictatorship
@@ -15,17 +16,10 @@
 - egalitarian
 - Xenophile
 
-## Absolute monarchy
-- Elitism
-- Authoritarian
-
 ## Divine mandate
 - Spiritualist
 
 # Oligarchy
-
-## Aristocratic oligarchy
-- Elitism
 
 ## Military junta
 - Militarist
@@ -56,17 +50,12 @@
 - Socalist
 - Pacifist
 
-## Direct democracy
+## Direct democracy (Councile democracy)
 - Individualist
 - Materialist
 
 ## Despotic democracy
 - Authoritarian
-
-## Council democracy
-- Egalitarian
-- Xenophile
-- Individualist
 
 ## Indirect democracy
 - Generic oligarchy
