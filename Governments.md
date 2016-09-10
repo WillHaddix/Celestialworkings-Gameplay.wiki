@@ -1,12 +1,10 @@
 # Dictatorships
 
-## Despotic monarchy
-- capitalist
-- industrialist
+## Authoritarian monarchy
+- Authoritarian
 
 ## Military dictatorship
 - Militarist
-- Authoritarian
 
 ## Feudal kingdom
 - Generic dictatorship
@@ -54,8 +52,9 @@
 - Individualist
 - Materialist
 
-## Despotic democracy
-- Authoritarian
+## Landed democracy
+- Capitalist
+- Industrialist
 
 ## Indirect democracy
 - Generic oligarchy
