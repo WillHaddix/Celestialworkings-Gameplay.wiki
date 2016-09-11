@@ -11,7 +11,9 @@
 
 ## Englightened monarchy
 - Materialist
-- egalitarian
+- socalist
+- Pacifist
+- egalitarian (breaks rule)
 - Xenophile
 
 ## Divine mandate
@@ -36,6 +38,8 @@
 
 ## Party council
 - Authoritarian
+- Isolationist
+- Xenophobe
 - Spiritualist
 
 # Democracy
@@ -52,9 +56,10 @@
 - Individualist
 - Materialist
 
-## Landed democracy
-- Capitalist
-- Industrialist
+## Guided democracy
+- Spiritualist
+- Isolationist
+- Xenophobe
 
 ## Indirect democracy
 - Generic oligarchy
