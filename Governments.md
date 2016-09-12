@@ -1,65 +1,93 @@
-# Dictatorships
+# 0-1 Ethic
 
-## Authoritarian monarchy
+## Dictatorships
+
+### Authoritarian monarchy
 - Authoritarian
 
-## Military dictatorship
+### Military dictatorship
 - Militarist
 
-## Feudal kingdom
+### Feudal kingdom
 - Generic dictatorship
 
-## Englightened monarchy
+### Englightened monarchy
 - Materialist
 - socalist
 - Pacifist
 - egalitarian (breaks rule)
 - Xenophile
 
-## Divine mandate
+### Divine mandate
 - Spiritualist
 
-# Oligarchy
+## Oligarchy
 
-## Military junta
+### Military junta
 - Militarist
 
-## Peaceful buracracy
+### Peaceful buracracy
 - Ecologist
 - socalist
 - Pacifist
 
-## Plutocratic oligarchy
+### Plutocratic oligarchy
 - Capitalist
 - Industrialist
 
-## Planetary federation
+### Planetary federation
 - Generic oligarchy
 
-## Party council
+### Party council
 - Authoritarian
 - Isolationist
 - Xenophobe
 - Spiritualist
 
-# Democracy
+## Democracy
 
-## Military democracy
+### Military democracy
  - Militarist
 
-## Morale democracy
+### Morale democracy
 - Ecologist
 - Socalist
 - Pacifist
 
-## Direct democracy (Councile democracy)
+### Direct democracy (Councile democracy)
 - Individualist
 - Materialist
 
-## Guided democracy
+### Guided democracy
 - Spiritualist
 - Isolationist
 - Xenophobe
 
-## Indirect democracy
+### Indirect democracy
 - Generic oligarchy
+
+# 2 Ethic combo
+
+## Dictatorships
+
+### Communist dictatorship
+* Socalist
+* AUthoritarian
+
+## Oligarchy
+
+### Crusader state
+* Militarist
+* Spiritualist
+
+## Democracy
+
+# 3 Ethic combo
+
+## Dictatorship
+
+### Divine imperium
+- Militarist
+- Spiritualist
+- Authoritarian
+
